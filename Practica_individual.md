@@ -1,0 +1,2 @@
+En aquesta practica hem acabat de perfeccionar el joc de cartes.
+He aconseguit fer el menu de opcions amb un estil coherent i fer que funcionin tots els butons. He creat les cartes i he fet que apareguin aleatories, no he sapigut fer que al equivocar-te es quedin un segon girades. He pogut fer que les opcions funcionin amb el phaser i que les cartes apareguin centrades.
